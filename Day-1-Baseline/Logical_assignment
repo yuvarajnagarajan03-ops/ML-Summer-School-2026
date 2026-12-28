@@ -1,0 +1,149 @@
+# DAY 1 – LOGICAL REASONING ASSESSMENT
+
+## 1. Assessment Details
+
+- **Assessment:** Logical Reasoning
+- **Total Questions:** 10
+- **Total Marks:** 10
+- **Marks Per Question:** 1
+- **Assessment Level:** Basic
+- **Result:** 10/10
+
+## 2. Questions and Answers
+
+### Question 1: Find the Largest Number
+
+Find the largest number among 15, 25, and 10.
+
+**Answer:** 25
+
+**Explanation:** 25 is greater than both 15 and 10.
+
+### Question 2: Even or Odd
+
+Identify whether 37 is an even or odd number.
+
+**Answer:** Odd Number
+
+**Explanation:** 37 is not divisible by 2.
+
+### Question 3: Number Series
+
+Find the next number:
+
+2, 4, 6, 8, ?
+
+**Answer:** 10
+
+**Explanation:** Each number increases by 2.
+
+### Question 4: Mathematical Calculation
+
+Calculate:
+
+25 + 35 + 40
+
+**Answer:** 100
+
+**Explanation:** 25 + 35 + 40 = 100.
+
+### Question 5: Multiplication Logic
+
+What is the result of 12 × 5?
+
+**Answer:** 60
+
+**Explanation:** 12 multiplied by 5 equals 60.
+
+### Question 6: Number Pattern
+
+Find the missing number:
+
+5, 10, 15, 20, ?
+
+**Answer:** 25
+
+**Explanation:** Each number increases by 5.
+
+### Question 7: Age Calculation
+
+A person's current age is 18. What will their age be after 5 years?
+
+**Answer:** 23 years
+
+**Explanation:** 18 + 5 = 23.
+
+### Question 8: Basic Division
+
+Divide 100 by 4.
+
+**Answer:** 25
+
+**Explanation:** 100 ÷ 4 = 25.
+
+### Question 9: Find the Smallest Number
+
+Find the smallest number among 45, 12, 30, and 20.
+
+**Answer:** 12
+
+**Explanation:** 12 is smaller than all the other given numbers.
+
+### Question 10: Predict the Python Output
+
+```python
+x = 10
+y = 20
+z = x + y
+
+print(z)
+```
+
+**Answer:** 30
+
+**Explanation:** The values of x and y are added and stored in z.
+
+## 3. Assessment Score
+
+| Assessment | Marks |
+|---|---:|
+| Question 1 | 1/1 |
+| Question 2 | 1/1 |
+| Question 3 | 1/1 |
+| Question 4 | 1/1 |
+| Question 5 | 1/1 |
+| Question 6 | 1/1 |
+| Question 7 | 1/1 |
+| Question 8 | 1/1 |
+| Question 9 | 1/1 |
+| Question 10 | 1/1 |
+| **Total** | **10/10** |
+
+### Final Score
+
+**Total Marks:** 10/10
+
+**Percentage:** 100%
+
+**Performance:** All 10 questions solved correctly.
+
+## 4. Skills Evaluated
+
+- Numerical Ability
+- Pattern Recognition
+- Mathematical Reasoning
+- Basic Problem Solving
+- Analytical Thinking
+- Programming Logic
+
+## 5. Learning Outcome
+
+Through this assessment, I practised basic numerical reasoning, number patterns, mathematical calculations, and programming logic. I developed a better understanding of problem-solving techniques and logical thinking.
+
+## 6. Conclusion
+
+The logical reasoning assessment provided an opportunity to practise fundamental problem-solving skills. All ten assessment questions were solved correctly, achieving a score of 10 out of 10.
+
+**Assessment Status:** Completed  
+**Day:** 1  
+**Assessment Score:** 100%
